@@ -1,0 +1,24 @@
+{
+  "collegeName": "New Arts, Commerce and Science College, Parner",
+  "address": "Tal-Parner, District Ahilyanagar (formerly Ahmednagar), Maharashtra 414302, India",
+  "phone": "02488-221537",
+  "fax": "02488-221535",
+  "email": "nascpar@rediffmail.com",
+  "officialWebsite": "https://newartscollegeparner.edu.in/",
+  "admissionPortal": "https://nacparner.vriddhionline.com/",
+  "admissionsTechnicalContact": {
+    "name": "Vilas Bhapkar",
+    "phones": ["9226832386", "9130046322"]
+  },
+  "officeHours": "Monday to Saturday (Working Days) — Confirm exact timings with the college office",
+  "rti": {
+    "description": "Public disclosures, statutory officers, and compliance details under the Right to Information Act, 2005.",
+    "sourceUrl": "https://newartscollegeparner.edu.in/rti/",
+    "note": "Contact the Public Information Officer (PIO) through the college administrative office for formal RTI applications."
+  },
+  "tenders": {
+    "description": "Institutional tender notifications and procurement notices published on the official college portal.",
+    "sourceUrl": "https://newartscollegeparner.edu.in/"
+  },
+  "mapSearchQuery": "New Arts Commerce and Science College Parner Ahilyanagar Maharashtra 414302"
+}

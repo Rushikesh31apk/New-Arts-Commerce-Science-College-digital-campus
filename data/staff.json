@@ -1,0 +1,1155 @@
+{
+  "note": "Published official directory entries (website footer 2023); confirm current status with college office.",
+  "teaching_source": "https://newartscollegeparner.edu.in/teaching-staff/",
+  "administrative_source": "https://newartscollegeparner.edu.in/administrative-staff/",
+  "teaching": [
+    {
+      "name": "Dr. Rangnath Kisan Aher",
+      "designation": "Principal",
+      "department": "Botany",
+      "published_joining_date": "1992-01-09",
+      "published_qualification": "Ph.D (12/12/1998)",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Dr. Dilip Raosaheb Thube",
+      "designation": "Professor, Vice-Principal & Head",
+      "department": "Chemistry",
+      "published_joining_date": "1993-08-20",
+      "published_qualification": "SET, NET, Ph.D",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Dr. Sahadev Kondaji Aher",
+      "designation": "Professor",
+      "department": "Botany",
+      "published_joining_date": "1986-09-11",
+      "published_qualification": "Ph.D",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Dr. Tukaram Sukhadev Thopate",
+      "designation": "Professor",
+      "department": "Chemistry",
+      "published_joining_date": "1993-12-13",
+      "published_qualification": "SET, Ph.D",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Dr. Ravindra Narayan Deshmukh",
+      "designation": "Professor and Head",
+      "department": "Botany",
+      "published_joining_date": "1993-08-19",
+      "published_qualification": "Ph.D",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Dr. Sukadeo Laxman Kadam",
+      "designation": "Professor and Head",
+      "department": "Physics",
+      "published_joining_date": "1994-09-03",
+      "published_qualification": "Ph.D",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Dr. Vijaykumar Subrav Raut",
+      "designation": "Professor and Head",
+      "department": "Hindi",
+      "published_joining_date": "2004-08-17",
+      "published_qualification": "Ph.D",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Dr. Sudhir Ranuji Wagh",
+      "designation": "Associate Professor and Head",
+      "department": "Zoology",
+      "published_joining_date": "1998-10-03",
+      "published_qualification": "Ph.D",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Dr. Deepak Pandharinath Sontakke",
+      "designation": "Associate Professor and Head",
+      "department": "Economics",
+      "published_joining_date": "2006-08-18",
+      "published_qualification": "SET, Ph.D",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Dr. Sanjay Mohan Gaikwad",
+      "designation": "Associate Professor and Head (DPE)",
+      "department": "Physical Education",
+      "published_joining_date": "2005-01-12",
+      "published_qualification": "SET, Ph.D",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Dr. Sajan Laxman Khapke",
+      "designation": "Associate Professor",
+      "department": "Botany",
+      "published_joining_date": "1994-09-14",
+      "published_qualification": "Ph.D",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Dr. Vijaya Pandurang Dhawale",
+      "designation": "Associate Professor",
+      "department": "Physics",
+      "published_joining_date": "1990-09-06",
+      "published_qualification": "Ph.D",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Dr. Sambhaji Mahipati Kale",
+      "designation": "Assistant Professor",
+      "department": "Chemistry",
+      "published_joining_date": "1994-08-04",
+      "published_qualification": "Ph.D",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Dr. Hanumant Yedu Gaikwad",
+      "designation": "Assistant Professor",
+      "department": "Hindi",
+      "published_joining_date": "1995-08-16",
+      "published_qualification": "Ph.D",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Dr. Bhimraj Jayram Kakade",
+      "designation": "Assistant Professor and Head",
+      "department": "History",
+      "published_joining_date": "1995-08-16",
+      "published_qualification": "Ph.D",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Dr. Raghunath Eknath Najan",
+      "designation": "Assistant Professor and Head",
+      "department": "Geography",
+      "published_joining_date": "1996-08-31",
+      "published_qualification": "Ph.D",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Dr. Rahul Saidaji Diggikar",
+      "designation": "Assistant Professor",
+      "department": "Chemistry",
+      "published_joining_date": "1998-10-03",
+      "published_qualification": "Ph.D",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Virendra Shankar Dhanashetti",
+      "designation": "Assistant Professor and Head",
+      "department": "Political Science",
+      "published_joining_date": "1998-10-05",
+      "published_qualification": "SET; Ph.D appearing",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Ashok Vitthal More",
+      "designation": "Assistant Professor and Head",
+      "department": "English",
+      "published_joining_date": "2006-08-16",
+      "published_qualification": "SET",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Dr. Bhausaheb Bhimaji Shelke",
+      "designation": "Librarian",
+      "department": "Library Science",
+      "published_joining_date": "2008-09-16",
+      "published_qualification": "Ph.D",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Dr. Dattatry Sahebrao Ghungarde",
+      "designation": "Assistant Professor",
+      "department": "Geography",
+      "published_joining_date": "2008-09-19",
+      "published_qualification": "NET, Ph.D",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Dr. Yuvaraj Manohar Waghere",
+      "designation": "Assistant Professor and Head",
+      "department": "Commerce",
+      "published_joining_date": "2009-06-23",
+      "published_qualification": "Ph.D",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Bhausaheb Sahebrao Narsale",
+      "designation": "Assistant Professor",
+      "department": "Chemistry",
+      "published_joining_date": "2009-07-10",
+      "published_qualification": "SET",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Sagar Dinkar Mhaske",
+      "designation": "Assistant Professor",
+      "department": "Chemistry",
+      "published_joining_date": "2009-12-02",
+      "published_qualification": "SET, NET",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Anil Jalindar Dhole",
+      "designation": "Assistant Professor",
+      "department": "Chemistry",
+      "published_joining_date": "2010-02-01",
+      "published_qualification": "SET, NET",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Dr. Ashok Vitthal Thokal",
+      "designation": "Assistant Professor",
+      "department": "Geography",
+      "published_joining_date": "2011-10-10",
+      "published_qualification": "NET, Ph.D",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Mahesh Sunil Aher",
+      "designation": "Assistant Professor",
+      "department": "Zoology",
+      "published_joining_date": "2012-03-03",
+      "published_qualification": "NET",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Shivaji Ranganath Pathare",
+      "designation": "Assistant Professor",
+      "department": "Commerce",
+      "published_joining_date": "2012-12-24",
+      "published_qualification": "SET, NET",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Dr. Haresh Samapat Shelke",
+      "designation": "Assistant Professor and Head",
+      "department": "Marathi",
+      "published_joining_date": "2012-12-27",
+      "published_qualification": "SET, Ph.D",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Jyotsna Dattatray Mhaske",
+      "designation": "Assistant Professor",
+      "department": "Geography",
+      "published_joining_date": "2013-04-08",
+      "published_qualification": "NET",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Ramesh Bhausaheb Kharade",
+      "designation": "Assistant Professor",
+      "department": "Physics",
+      "published_joining_date": "2013-04-08",
+      "published_qualification": "NET (date typo on page)",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Rani Dadabhau Sonawane",
+      "designation": "Assistant Professor and Head",
+      "department": "Mathematics",
+      "published_joining_date": "2013-04-25",
+      "published_qualification": "NET",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Nilesh Arjun Pawar",
+      "designation": "Assistant Professor",
+      "department": "Physics",
+      "published_joining_date": "2017-09-01",
+      "published_qualification": "NET",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Dr. Ashok Vishwanth Ghorpade",
+      "designation": "Assistant Professor",
+      "department": "Economics",
+      "published_joining_date": "2017-09-01",
+      "published_qualification": "Ph.D",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Dr. Pranjali Pandurang Bharate",
+      "designation": "Assistant Professor",
+      "department": "English",
+      "published_joining_date": "2017-07-22",
+      "published_qualification": "Ph.D",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Dr. Maya Narayan Lahare",
+      "designation": "Assistant Professor",
+      "department": "Marathi",
+      "published_joining_date": "2018-07-11",
+      "published_qualification": "Ph.D",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Dr. Bhushan Dinkar Bhalerao",
+      "designation": "Assistant Professor",
+      "department": "Commerce",
+      "published_joining_date": "2014-07-14",
+      "published_qualification": "Ph.D",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Dr. Vishal Gulabeao Salve",
+      "designation": "Assistant Professor",
+      "department": "English",
+      "published_joining_date": "2019-07-01",
+      "published_qualification": "Ph.D",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Dr. Kakasaheb Mahadev Tele",
+      "designation": "Assistant Professor",
+      "department": "Commerce",
+      "published_joining_date": "2022-03-17",
+      "published_qualification": "Ph.D",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Supriya Sudam Raskar",
+      "designation": "Assistant Professor",
+      "department": "Mathematics",
+      "published_joining_date": "2020-09-03",
+      "published_qualification": "SET, NET",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Tahenishjahan Kalim Mujawar",
+      "designation": "Assistant Professor",
+      "department": "B.Voc. Software Development",
+      "published_joining_date": "2021-02-16",
+      "published_qualification": "SET",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Pravin Namdev Daule",
+      "designation": "Assistant Professor",
+      "department": "Chemistry",
+      "published_joining_date": "2011-07-22",
+      "published_qualification": "SET",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Navanath Bhausaheb Chede",
+      "designation": "Assistant Professor",
+      "department": "Chemistry",
+      "published_joining_date": "2014-07-14",
+      "published_qualification": "SET",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Dr. Nandkumar Bhaysaheb Udar",
+      "designation": "Assistant Professor",
+      "department": "Marathi",
+      "published_joining_date": "2019-07-07",
+      "published_qualification": "SET",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Suraj Prabhakar Gaikwad",
+      "designation": "Assistant Professor and Head",
+      "department": "Computer Science",
+      "published_joining_date": "2016-06-15",
+      "published_qualification": "SET, NET",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Rani Malang Shaikh",
+      "designation": "Assistant Professor",
+      "department": "Botany",
+      "published_joining_date": "2011-08-08",
+      "published_qualification": "SET",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Kiran Kundlik Sasane",
+      "designation": "Assistant Professor",
+      "department": "Geography",
+      "published_joining_date": "2015-09-21",
+      "published_qualification": "SET, NET",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Ranjit Arun Shinde",
+      "designation": "Assistant Professor and Head",
+      "department": "BBA Computer Application",
+      "published_joining_date": "2014-07-16",
+      "published_qualification": "SET",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Anil Bhimraj Chindhe",
+      "designation": "Assistant Professor",
+      "department": "English",
+      "published_joining_date": "2016-07-01",
+      "published_qualification": "SET",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Abasaheb Tanhaji Gandal",
+      "designation": "Assistant Professor",
+      "department": "History",
+      "published_joining_date": "2016-07-01",
+      "published_qualification": "SET",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Ashwini Kisan Thube",
+      "designation": "Assistant Professor",
+      "department": "Chemistry",
+      "published_joining_date": "2017-07-18",
+      "published_qualification": "SET",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Varsha Ravikant Magar",
+      "designation": "Assistant Professor",
+      "department": "Chemistry",
+      "published_joining_date": "2018-08-07",
+      "published_qualification": "SET",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Sandip Ashok Thombare",
+      "designation": "Assistant Professor",
+      "department": "Political Science",
+      "published_joining_date": "2019-07-25",
+      "published_qualification": "SET",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Dr. Sarita Gopalrao Kundlikar",
+      "designation": "Assistant Professor",
+      "department": "Chemistry",
+      "published_joining_date": "2016-12-01",
+      "published_qualification": "SET, NET, Ph.D",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Pratiksha Shivaji Tanpure",
+      "designation": "Assistant Professor",
+      "department": "Hindi",
+      "published_joining_date": "SOURCE_DATE_TYPO: 1916-01-07",
+      "published_qualification": "SET, NET",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Shubhada Shivaji Arde",
+      "designation": "Assistant Professor",
+      "department": "Hindi",
+      "published_joining_date": "2016-01-07",
+      "published_qualification": "SET, NET",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Sanjay Sukhdev Aher",
+      "designation": "Assistant Professor",
+      "department": "Geography",
+      "published_joining_date": "2016-07-01",
+      "published_qualification": "NET",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Tushar Ambadas Galbote",
+      "designation": "Assistant Professor",
+      "department": "Commerce",
+      "published_joining_date": "2019-08-07",
+      "published_qualification": "NET",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Bharat Ashok Chaudhari",
+      "designation": "Assistant Professor",
+      "department": "Botany",
+      "published_joining_date": "2016-08-08",
+      "published_qualification": "PG",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Tushar Shivaji Chikane",
+      "designation": "Assistant Professor",
+      "department": "Botany",
+      "published_joining_date": "2016-08-01",
+      "published_qualification": "PG",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Rihana Akil Shaikh",
+      "designation": "Assistant Professor",
+      "department": "Botany",
+      "published_joining_date": "2019-07-15",
+      "published_qualification": "PG",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Shraddha Ananda Thube",
+      "designation": "Assistant Professor",
+      "department": "Botany",
+      "published_joining_date": "2021-10-11",
+      "published_qualification": "PG",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Dipali Dattatraya Pawar",
+      "designation": "Assistant Professor",
+      "department": "Botany",
+      "published_joining_date": "2022-04-01",
+      "published_qualification": "PG",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Gulbasha Kalomouddin Mujavar",
+      "designation": "Assistant Professor",
+      "department": "Botany",
+      "published_joining_date": "2021-02-22",
+      "published_qualification": "PG",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Swati Shivaji Chaudhri",
+      "designation": "Assistant Professor",
+      "department": "Chemistry",
+      "published_joining_date": "2021-02-22",
+      "published_qualification": "PG",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Madhuri Sudhakar Tarade",
+      "designation": "Assistant Professor",
+      "department": "Chemistry",
+      "published_joining_date": "2021-02-22",
+      "published_qualification": "PG",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Ganesh Mohan Repale",
+      "designation": "Assistant Professor",
+      "department": "Physics",
+      "published_joining_date": "2013-07-22",
+      "published_qualification": "PG",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Vishal Balasaheb Sherkar",
+      "designation": "Assistant Professor",
+      "department": "Physics",
+      "published_joining_date": "2015-06-29",
+      "published_qualification": "PG",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Mahesh Sundar Parjane",
+      "designation": "Assistant Professor",
+      "department": "Physics",
+      "published_joining_date": "2015-07-03",
+      "published_qualification": "PG",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Rohan Gangadhar Korde",
+      "designation": "Assistant Professor",
+      "department": "Physics",
+      "published_joining_date": "2015-07-03",
+      "published_qualification": "PG",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Pramod Shankar Magar",
+      "designation": "Assistant Professor",
+      "department": "Physics",
+      "published_joining_date": "2018-12-13",
+      "published_qualification": "PG",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Yogesh Shivaji Gadekar",
+      "designation": "Assistant Professor",
+      "department": "Zoology",
+      "published_joining_date": "2021-08-11",
+      "published_qualification": "PG",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Rajshri Visnu Zaware",
+      "designation": "Assistant Professor",
+      "department": "Zoology",
+      "published_joining_date": "2021-01-11",
+      "published_qualification": "PG",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Jyoti Anil Thokal",
+      "designation": "Assistant Professor",
+      "department": "Zoology",
+      "published_joining_date": "2021-01-15",
+      "published_qualification": "PG",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Dhanshree Sanjay Kaware",
+      "designation": "Assistant Professor",
+      "department": "Mathematics",
+      "published_joining_date": "2020-01-18",
+      "published_qualification": "PG",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Nutan Tatyaba Mandge",
+      "designation": "Assistant Professor",
+      "department": "Mathematics",
+      "published_joining_date": "2020-11-09",
+      "published_qualification": "PG",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Varsharani Chandrakant Gadhave",
+      "designation": "Assistant Professor",
+      "department": "Mathematics",
+      "published_joining_date": "2021-02-20",
+      "published_qualification": "PG",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Komal Anil Pawar",
+      "designation": "Assistant Professor",
+      "department": "Mathematics",
+      "published_joining_date": "2021-02-15",
+      "published_qualification": "PG",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Ashiya Gafur Tamboli",
+      "designation": "Assistant Professor",
+      "department": "Mathematics",
+      "published_joining_date": "2021-11-08",
+      "published_qualification": "PG",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Nilesh Balu Sobale",
+      "designation": "Assistant Professor",
+      "department": "Computer Science",
+      "published_joining_date": "2017-07-03",
+      "published_qualification": "PG",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Amol Popatrao Wabale",
+      "designation": "Assistant Professor",
+      "department": "Computer Science",
+      "published_joining_date": "2019-07-17",
+      "published_qualification": "PG",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Yogini Rakhmaji Satpute",
+      "designation": "Assistant Professor",
+      "department": "Computer Science",
+      "published_joining_date": "2021-02-17",
+      "published_qualification": "PG",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Ramdas Machindra Gholap",
+      "designation": "Assistant Professor",
+      "department": "Computer Science",
+      "published_joining_date": "2020-02-15",
+      "published_qualification": "PG",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Sayaji Fakira Mohite",
+      "designation": "Assistant Professor",
+      "department": "Computer Science",
+      "published_joining_date": "2021-10-20",
+      "published_qualification": "PG",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Pritam Sanjay Navale",
+      "designation": "Assistant Professor",
+      "department": "Computer Science",
+      "published_joining_date": "2021-01-11",
+      "published_qualification": "PG",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Sachin Pandharinath Gayakhe",
+      "designation": "Assistant Professor",
+      "department": "Computer Science",
+      "published_joining_date": "2021-11-15",
+      "published_qualification": "PG",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Sonali Sarudas Ambekar",
+      "designation": "Assistant Professor",
+      "department": "Computer Science",
+      "published_joining_date": "2021-11-15",
+      "published_qualification": "PG",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Priyanka Baburao Patade",
+      "designation": "Assistant Professor",
+      "department": "Computer Science",
+      "published_joining_date": "2021-11-08",
+      "published_qualification": "PG",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Ankush Bhagwant Zaware",
+      "designation": "Assistant Professor",
+      "department": "Computer Science",
+      "published_joining_date": "2021-11-15",
+      "published_qualification": "PG",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Vaibhav Dattatraya Rokade",
+      "designation": "Assistant Professor",
+      "department": "Computer Science",
+      "published_joining_date": "2021-07-15",
+      "published_qualification": "PG",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Priya Sanjay Naswale",
+      "designation": "Assistant Professor",
+      "department": "Computer Science",
+      "published_joining_date": "2021-11-15",
+      "published_qualification": "PG",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Priyanka Ranganath Atkar",
+      "designation": "Assistant Professor",
+      "department": "BBA Computer Application",
+      "published_joining_date": "2018-07-12",
+      "published_qualification": "PG",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Snehal Rajendra Zarekar",
+      "designation": "Assistant Professor",
+      "department": "BBA Computer Application",
+      "published_joining_date": "2021-12-10",
+      "published_qualification": "PG",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Jyoti Dnyandev Gaikwad",
+      "designation": "Assistant Professor",
+      "department": "BBA Computer Application",
+      "published_joining_date": "2022-01-05",
+      "published_qualification": "PG",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Kondaji Maruti Sabale",
+      "designation": "Assistant Professor and Head",
+      "department": "B.Voc. Software Development",
+      "published_joining_date": "2019-07-11",
+      "published_qualification": "PG",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Vidya Ananda Thube",
+      "designation": "Assistant Professor",
+      "department": "B.Voc. Software Development",
+      "published_joining_date": "2021-03-01",
+      "published_qualification": "PG",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Dr. Pankaj Nagnathrao Patil",
+      "designation": "Assistant Professor",
+      "department": "B.Voc. Software Development",
+      "published_joining_date": "2021-03-01",
+      "published_qualification": "Ph.D",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Atul Tukaram Zanjad",
+      "designation": "Assistant Professor",
+      "department": "Marathi",
+      "published_joining_date": "2021-11-22",
+      "published_qualification": "PG",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    }
+  ],
+  "administrative": [
+    {
+      "name": "Balasaheb Guman Giri",
+      "designation": "Office Superintendent",
+      "published_joining_date": "2003-06-23",
+      "published_qualification": "B.Com., B.Lib",
+      "source": "https://newartscollegeparner.edu.in/administrative-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Sunil Haribhau Chavhan",
+      "designation": "Head Clerk",
+      "published_joining_date": "1996-12-15",
+      "published_qualification": "M.A., B.Ed",
+      "source": "https://newartscollegeparner.edu.in/administrative-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Rohini Rambhau Dighe",
+      "designation": "Senior Clerk",
+      "published_joining_date": "2007-10-15",
+      "published_qualification": "M.A",
+      "source": "https://newartscollegeparner.edu.in/administrative-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Baburav Shankar Shinde",
+      "designation": "Junior Clerk",
+      "published_joining_date": "2013-12-27",
+      "published_qualification": "M.A., B.Ed",
+      "source": "https://newartscollegeparner.edu.in/administrative-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Rupesh Eknath Shinde",
+      "designation": "Laboratory Assistant",
+      "published_joining_date": "2009-08-01",
+      "published_qualification": "S.Y.B.A",
+      "source": "https://newartscollegeparner.edu.in/administrative-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Revaji Kondiba Tambe",
+      "designation": "Laboratory Attendant",
+      "published_joining_date": "1985-02-04",
+      "published_qualification": "S.S.C",
+      "source": "https://newartscollegeparner.edu.in/administrative-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Ankush Bhau Pote",
+      "designation": "Library Attendant",
+      "published_joining_date": "1990-05-03",
+      "published_qualification": "B.A",
+      "source": "https://newartscollegeparner.edu.in/administrative-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Thakaram Chimaji Buge",
+      "designation": "Library Attendant",
+      "published_joining_date": "1990-05-03",
+      "published_qualification": "B.Com",
+      "source": "https://newartscollegeparner.edu.in/administrative-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Sudhakar Madhav Panpatil",
+      "designation": "Laboratory Attendant",
+      "published_joining_date": "1992-03-31",
+      "published_qualification": "S.S.C Fail",
+      "source": "https://newartscollegeparner.edu.in/administrative-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Balasaheb Pandharinath Ighe",
+      "designation": "Laboratory Attendant",
+      "published_joining_date": "2000-02-01",
+      "published_qualification": "M.A., M.P.Ed., C.T.C",
+      "source": "https://newartscollegeparner.edu.in/administrative-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Surendra Laxman Bhujbal",
+      "designation": "Laboratory Attendant",
+      "published_joining_date": "2003-06-27",
+      "published_qualification": "M.Com., B.Ed., B.Lib., C.T.C",
+      "source": "https://newartscollegeparner.edu.in/administrative-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Namdev Baban Thange",
+      "designation": "Library Clerk",
+      "published_joining_date": "2003-06-27",
+      "published_qualification": "B.A",
+      "source": "https://newartscollegeparner.edu.in/administrative-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Subhash Mathu Barde",
+      "designation": "Laboratory Attendant",
+      "published_joining_date": "2003-06-30",
+      "published_qualification": "H.S.C",
+      "source": "https://newartscollegeparner.edu.in/administrative-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Janardhan Ashok Barde",
+      "designation": "Laboratory Attendant",
+      "published_joining_date": "2013-12-27",
+      "published_qualification": "H.S.C",
+      "source": "https://newartscollegeparner.edu.in/administrative-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Babaurav Raghunath Suryawanshi",
+      "designation": "Peon",
+      "published_joining_date": "2003-06-30",
+      "published_qualification": "M.A",
+      "source": "https://newartscollegeparner.edu.in/administrative-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Ashok Lalasaheb Vharkate",
+      "designation": "Peon",
+      "published_joining_date": "2009-08-01",
+      "published_qualification": "M.A",
+      "source": "https://newartscollegeparner.edu.in/administrative-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Tukaram Salba Datir",
+      "designation": "Peon",
+      "published_joining_date": "2007-08-13",
+      "published_qualification": "M.A",
+      "source": "https://newartscollegeparner.edu.in/administrative-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Ganesh Malhari Sabale",
+      "designation": "Peon",
+      "published_joining_date": "2009-08-01",
+      "published_qualification": "M.A",
+      "source": "https://newartscollegeparner.edu.in/administrative-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Sangita Kondaji Zaware",
+      "designation": "Junior Clerk",
+      "published_joining_date": "2005-09-01",
+      "published_qualification": "M.A., MS-CIT, Typing Marathi/English",
+      "source": "https://newartscollegeparner.edu.in/administrative-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Vilas Rangnath Bhapkar",
+      "designation": "Computer Assistant",
+      "published_joining_date": "2009-12-24",
+      "published_qualification": "M.A., MS-CIT, Typing Marathi/English",
+      "source": "https://newartscollegeparner.edu.in/administrative-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Pravin Jayram Karkhile",
+      "designation": "Computer Assistant",
+      "published_joining_date": "2011-04-28",
+      "published_qualification": "M.Com., Typing Marathi/Hindi/English",
+      "source": "https://newartscollegeparner.edu.in/administrative-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Ganesh Bhaskar Zaware",
+      "designation": "Computer Assistant",
+      "published_joining_date": "2017-07-01",
+      "published_qualification": "M.A., MS-CIT, Typing Marathi/English",
+      "source": "https://newartscollegeparner.edu.in/administrative-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Rajedra Dadabhau Ware",
+      "designation": "Laboratory Attendant",
+      "published_joining_date": "2017-07-01",
+      "published_qualification": "M.A., Hindi",
+      "source": "https://newartscollegeparner.edu.in/administrative-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Subhash Dyandev Supekar",
+      "designation": "Laboratory Attendant",
+      "published_joining_date": "2011-02-01",
+      "published_qualification": "H.S.C",
+      "source": "https://newartscollegeparner.edu.in/administrative-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Vaibhav Sunil Gholap",
+      "designation": "Laboratory Attendant",
+      "published_joining_date": "2019-07-01",
+      "published_qualification": "11th Science",
+      "source": "https://newartscollegeparner.edu.in/administrative-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Nanabhau Ravsaheb Shinde",
+      "designation": "Laboratory Attendant",
+      "published_joining_date": "2019-07-01",
+      "published_qualification": "M.A. Geography, MS-CIT, English typing",
+      "source": "https://newartscollegeparner.edu.in/administrative-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Babaji Bhimaji Repale",
+      "designation": "Laboratory Attendant",
+      "published_joining_date": "2021-10-01",
+      "published_qualification": "H.S.C",
+      "source": "https://newartscollegeparner.edu.in/administrative-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Jyoti Uday Patke",
+      "designation": "Computer Assistant",
+      "published_joining_date": "2019-06-16",
+      "published_qualification": "M.Com., M.Lib, MS-CIT",
+      "source": "https://newartscollegeparner.edu.in/administrative-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Pushpa Sitaram Gajare",
+      "designation": "Computer Assistant",
+      "published_joining_date": "2018-06-16",
+      "published_qualification": "M.A., M.Lib, MS-CIT, Marathi/English typing",
+      "source": "https://newartscollegeparner.edu.in/administrative-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Sayali Ananda Sonwane",
+      "designation": "Computer Assistant",
+      "published_joining_date": "2020-06-24",
+      "published_qualification": "M.C.S., MS-CIT, English typing",
+      "source": "https://newartscollegeparner.edu.in/administrative-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Jivan Nanabhau Jadhav",
+      "designation": "Junior Clerk",
+      "published_joining_date": "2017-07-01",
+      "published_qualification": "M.A. Marathi, MS-CIT, English typing",
+      "source": "https://newartscollegeparner.edu.in/administrative-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Sachin Babasaheb Borude",
+      "designation": "Junior Clerk",
+      "published_joining_date": "2018-06-01",
+      "published_qualification": "M.A., MS-CIT, Marathi/English typing",
+      "source": "https://newartscollegeparner.edu.in/administrative-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    },
+    {
+      "name": "Nitin Waliba Deshmukh",
+      "designation": "Junior Clerk",
+      "published_joining_date": "2022-03-01",
+      "published_qualification": "M.Com., MS-CIT, Marathi/English typing",
+      "source": "https://newartscollegeparner.edu.in/administrative-staff/",
+      "verification_status": "official_directory_entry_not_currently_verified"
+    }
+  ]
+}

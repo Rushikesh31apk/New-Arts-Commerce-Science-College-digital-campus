@@ -1,0 +1,25 @@
+{
+  "academicCalendar": {
+    "overview": "Published annually in alignment with Savitribai Phule Pune University (SPPU) term dates, covering teaching schedules, internal assessments, holidays, and co-curricular milestones.",
+    "sourceUrl": "https://newartscollegeparner.edu.in/",
+    "terms": [
+      { "term": "First Term (Odd Semesters)", "activities": "Admissions, Deeksharambh Induction, First-Term Teaching, Continuous Internal Evaluation (CIE), University Odd-Semester Exams" },
+      { "term": "Second Term (Even Semesters)", "activities": "Second-Term Teaching, NSS/Cultural/Sports Weeks, Practical Examinations, University Even-Semester Exams, Annual Result Processing" }
+    ]
+  },
+  "examination": {
+    "cellOverview": "The college Examination Committee coordinates Continuous Internal Evaluation (CIE), SPPU theory and practical examination logistics, seating arrangements, and student grievance/re-evaluation support.",
+    "policyPoints": [
+      "Internal Evaluation (CIE) conducted per Savitribai Phule Pune University (SPPU) & NEP-2020 norms.",
+      "Semester-end theory and practical examinations follow SPPU timetables and ordinances.",
+      "Re-evaluation, photocopy, and verification applications are processed as per SPPU exam schedules.",
+      "Examination Grievance Redressal mechanism handles timetable, hall-ticket, or result discrepancies."
+    ],
+    "sections": [
+      { "title": "Schedule & Timetable", "description": "Current theory and practical examination timetables published on the official Examination portal and college notice boards.", "status": "Confirm current semester dates on official portal" },
+      { "title": "Previous Question Papers", "description": "Reference question papers maintained by Central Library and departmental repositories.", "status": "Available via Central Library / Official Portal" },
+      { "title": "Rank Holders & Results", "description": "Meritorious university rank holders and official result portals managed in coordination with SPPU.", "status": "Verify latest merit list with Exam Cell" },
+      { "title": "Grievance & Forms", "description": "Students with exam form, hall-ticket, or assessment queries should contact the Examination Cell promptly.", "status": "Available at Exam Cell / Official Portal" }
+    ]
+  }
+}

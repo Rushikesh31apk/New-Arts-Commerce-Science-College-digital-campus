@@ -1,0 +1,52 @@
+{
+  "faqs": [
+    {
+      "q": "Who is the Principal of New Arts College Parner?",
+      "a": "The official teaching staff directory lists Dr. Rangnath Kisan Aher as Principal. Confirm current office-holder status with the college if needed.",
+      "source": "https://newartscollegeparner.edu.in/teaching-staff/",
+      "status": "published_official_directory"
+    },
+    {
+      "q": "What is the college NAAC grade?",
+      "a": "The college's fourth-cycle accreditation page lists A++ with CGPA 3.54, valid from 11 April 2023 to 10 April 2028.",
+      "source": "https://newartscollegeparner.edu.in/accreditation/",
+      "status": "official_accreditation_record"
+    },
+    {
+      "q": "Which university is the college affiliated to?",
+      "a": "Savitribai Phule Pune University, Pune.",
+      "source": "https://newartscollegeparner.edu.in/principal-desk/",
+      "status": "official_page"
+    },
+    {
+      "q": "Where can I apply online for 2026-27?",
+      "a": "Use the college admission portal linked from the admissions page: https://nacparner.vriddhionline.com/. Check the latest notice for course-specific eligibility and dates.",
+      "source": "https://newartscollegeparner.edu.in/admissions/",
+      "status": "2026-27_admission_page"
+    },
+    {
+      "q": "What is the college contact number?",
+      "a": "The official website lists 02488-221537. Email: nascpar@rediffmail.com.",
+      "source": "https://newartscollegeparner.edu.in/",
+      "status": "official_homepage"
+    },
+    {
+      "q": "Who is the Vice-Principal?",
+      "a": "The college website has conflicting information: the homepage Principal Desk names Prof. (Dr.) T. S. Thopate, while the teaching staff directory names Dr. Dilip Raosaheb Thube as Vice-Principal. Please contact the college office to confirm the current appointment.",
+      "source": "https://newartscollegeparner.edu.in/ and https://newartscollegeparner.edu.in/teaching-staff/",
+      "status": "conflicting_official_sources"
+    },
+    {
+      "q": "What is the M.Sc. Computer Science fee for 2026-27?",
+      "a": "The published PG fee chart shows first year: scholarship fee ₹2,495, FEG ₹39,535, university fee paying ₹79,535 and college fee ₹45,000; second year: ₹1,845, ₹37,845, ₹77,745 and ₹42,000 respectively. These are separate columns; confirm the actual payable total with accounts.",
+      "source": "https://newartscollegeparner.edu.in/wp-content/uploads/2026/07/PG-Fee-Chart-2026-27_0001.pdf",
+      "status": "official_fee_chart_2026_27"
+    },
+    {
+      "q": "Does the college offer B.Sc. Computer Science?",
+      "a": "Yes. The Computer Science department page lists B.Sc. Computer Science as a three-year programme and states eligibility as HSC with Mathematics or a three-year diploma after SSC. The page lists an intake capacity of 160; verify current-year intake.",
+      "source": "https://newartscollegeparner.edu.in/department/science/computer-science/",
+      "status": "official_department_page"
+    }
+  ]
+}

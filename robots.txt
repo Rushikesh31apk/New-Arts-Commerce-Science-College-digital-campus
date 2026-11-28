@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nacscp.vercel.app/sitemap.xml

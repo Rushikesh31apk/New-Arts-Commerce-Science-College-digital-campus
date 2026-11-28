@@ -1,0 +1,49 @@
+{
+  "principal": {
+    "name": "Dr. Rangnath Kisan Aher",
+    "qualification": "M.Sc., Ph.D., FHAS, FISST",
+    "designation": "Principal",
+    "department": "Botany",
+    "publishedJoiningDate": "1992-01-09",
+    "photo": "images/Aher.jpg",
+    "message": "Ahmednagar Jilha Maratha Vidya Prasarak Samaj's New Arts, Commerce and Science College, Parner, established in 1977, continues its journey of academic excellence, rural empowerment, and holistic student development under Savitribai Phule Pune University.",
+    "sourceUrl": "https://newartscollegeparner.edu.in/principal-desk/"
+  },
+  "vicePrincipal": {
+    "name": "Prof. (Dr.) T. S. Thopate",
+    "qualification": "M.Sc., M.Phil., Ph.D., SET",
+    "designation": "Vice-Principal & IQAC Coordinator · Head, Dept. of Chemistry & Research Center",
+    "photo": "images/thopate.jpg",
+    "message": "Committed to strengthening research culture, NEP-2020 readiness, and academic quality across the institution, fostering an environment of innovation and continuous improvement.",
+    "sourceUrl": "https://newartscollegeparner.edu.in/from-vice-principal-and-iqac-coordinators-desk/",
+    "verificationNote": "Official pages show a discrepancy: the homepage Principal/Vice-Principal Desk names Prof. (Dr.) T. S. Thopate, whereas the 2023-footer Teaching Staff directory lists Dr. Dilip Raosaheb Thube as Professor, Vice-Principal & Head (Chemistry). Confirm the current appointment with the college office."
+  },
+  "organogramLevels": [
+    { "level": "Apex Management", "body": "Ahmednagar Jilha Maratha Vidya Prasarak Samaj (AJMVPS) Governing Council", "role": "Policy formulation, trust governance, and institutional oversight." },
+    { "level": "Institutional Governance", "body": "College Development Committee (CDC) & Principal", "role": "Strategic planning, academic administration, budgeting, and compliance under Maharashtra Public Universities Act." },
+    { "level": "Academic & Quality Coordination", "body": "Vice-Principal & IQAC Coordinator", "role": "Quality assurance (NAAC/AQAR/AAA), curriculum implementation, and inter-departmental coordination." },
+    { "level": "Departments & Administrative Wings", "body": "19 Heads of Departments, Teaching Faculty, Office Superintendent, Accounts, Library & Examination Cell", "role": "Day-to-day teaching, research, student services, admissions, and exams." }
+  ],
+  "statutoryCells": [
+    { "name": "Anti-Ragging Cell", "purpose": "Ensures a ragging-free campus environment in accordance with UGC regulations." },
+    { "name": "Grievance Redressal Cell", "purpose": "Addresses academic, administrative, and examination grievances fairly and promptly." },
+    { "name": "Internal Complaints / Sexual Harassment Prevention Cell", "purpose": "Ensures workplace and campus safety and gender dignity." },
+    { "name": "SC / ST Cell", "purpose": "Facilitates welfare schemes, scholarships, and equal opportunity support." },
+    { "name": "OBC Cell", "purpose": "Coordinates scholarship guidance and student welfare support for OBC students." },
+    { "name": "Electoral Literacy Club (ELC)", "purpose": "Promotes voter registration and democratic civic awareness among students." }
+  ],
+  "committees": [
+    "College Development Committee (CDC)",
+    "Internal Quality Assurance Cell (IQAC)",
+    "Examination Committee",
+    "Library Committee",
+    "Student Mentoring Cell",
+    "Institution's Innovation Council (IIC)",
+    "Women's Empowerment Cell",
+    "Board of Student Development (BSD)",
+    "NSS & NCC Advisory Committees",
+    "Career Guidance & Placement Cell"
+  ],
+  "codeOfConduct": "The institution maintains a formal Code of Conduct defining ethical responsibilities, academic integrity, attendance norms, and professional standards for the Principal, teaching staff, non-teaching staff, and students.",
+  "financeAndAccounts": "Financial operations, tuition and scholarship fee disbursements, UGC/RUSA/DST-FIST grants, and audited institutional accounts are managed by the Finance & Accounts section under the supervision of the Principal and AJMVPS."
+}

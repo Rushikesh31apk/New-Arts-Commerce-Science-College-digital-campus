@@ -1,0 +1,40 @@
+{
+  "events": [
+    {
+      "title": "Deeksharambh — Student Induction Programme",
+      "date": "Annual Academic Start",
+      "venue": "Main Seminar Hall & Campus",
+      "department": "Student Welfare / IQAC",
+      "description": "Orientation programme introducing newly admitted UG and PG students to campus facilities, Academic Bank of Credits (ABC), mentoring, library resources, and co-curricular cells.",
+      "image": "images/3.webp",
+      "status": "Annual Institutional Programme"
+    },
+    {
+      "title": "NSS Community Outreach & Blood Donation Camp",
+      "date": "Annual NSS Calendar",
+      "venue": "Campus & Adopted Villages, Parner",
+      "department": "National Service Scheme (NSS)",
+      "description": "Student volunteers participate in community cleanliness (Shramdan), tree plantation, health awareness, and rural winter camps.",
+      "image": "images/5.webp",
+      "status": "Annual Extension Activity"
+    },
+    {
+      "title": "National Sports Day & Annual Athletics",
+      "date": "Annual Sports Calendar",
+      "venue": "College Playgrounds & Gymnasium",
+      "department": "Physical Education and Sports",
+      "description": "Inter-collegiate and intra-collegiate sports tournaments promoting fitness, sportsmanship, and university representation.",
+      "image": "images/1.jpg",
+      "status": "Annual Sports Activity"
+    },
+    {
+      "title": "Cultural Activities & College Magazine 'Chetana'",
+      "date": "Annual Cultural Calendar",
+      "venue": "Campus Auditorium",
+      "department": "Cultural Committee / BSD",
+      "description": "Showcasing student literary, dramatic, musical, and fine-arts talent alongside the annual college magazine Chetana.",
+      "image": "images/7.webp",
+      "status": "Annual Cultural Programme"
+    }
+  ]
+}

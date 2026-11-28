@@ -1,0 +1,318 @@
+{
+  "currency": "INR",
+  "ug_source": "https://newartscollegeparner.edu.in/wp-content/uploads/2026/07/UG-Fee-Chart-2026-27_0001.pdf",
+  "pg_source": "https://newartscollegeparner.edu.in/wp-content/uploads/2026/07/PG-Fee-Chart-2026-27_0001.pdf",
+  "ug": [
+    {
+      "class": "FYBA",
+      "scholarship": 1500,
+      "ebc": 3050,
+      "paying": 4100
+    },
+    {
+      "class": "SYBA",
+      "scholarship": 1135,
+      "ebc": 2145,
+      "paying": 3195
+    },
+    {
+      "class": "TYBA",
+      "scholarship": 1135,
+      "ebc": 2145,
+      "paying": 3195
+    },
+    {
+      "class": "FYBCOM",
+      "scholarship": 1540,
+      "ebc": 3090,
+      "paying": 4290
+    },
+    {
+      "class": "SYBCOM",
+      "scholarship": 1135,
+      "ebc": 2225,
+      "paying": 3425
+    },
+    {
+      "class": "TYBCOM",
+      "scholarship": 1135,
+      "ebc": 2265,
+      "paying": 3465
+    },
+    {
+      "class": "FYBSC",
+      "scholarship": 1500,
+      "ebc": 3200,
+      "paying": 4250
+    },
+    {
+      "class": "SYBSC",
+      "scholarship": 1135,
+      "ebc": 2295,
+      "paying": 3345
+    },
+    {
+      "class": "TYBSC",
+      "scholarship": 1135,
+      "ebc": 2295,
+      "paying": 3345
+    },
+    {
+      "class": "FYBCA",
+      "scholarship": 1885,
+      "feg": 7736,
+      "paying": 24636
+    },
+    {
+      "class": "SYBCA",
+      "scholarship": 1135,
+      "feg": 5946,
+      "paying": 22846
+    },
+    {
+      "class": "TYBCA",
+      "scholarship": 1135,
+      "feg": 5946,
+      "paying": 22846
+    },
+    {
+      "class": "FYBBA",
+      "scholarship": 1885,
+      "feg": 7736,
+      "paying": 24636
+    },
+    {
+      "class": "SYBBA",
+      "scholarship": 1135,
+      "feg": 5946,
+      "paying": 22846
+    },
+    {
+      "class": "TYBBA",
+      "scholarship": 1135,
+      "feg": 5946,
+      "paying": 22846
+    },
+    {
+      "class": "FYBVoc",
+      "scholarship": 2700,
+      "feg": 14900,
+      "paying": 14900
+    },
+    {
+      "class": "SYBVoc",
+      "scholarship": 2100,
+      "feg": 14260,
+      "paying": 14260
+    },
+    {
+      "class": "TYBVoc",
+      "scholarship": 2100,
+      "feg": 14260,
+      "paying": 14260
+    },
+    {
+      "class": "FYBSc Computer Science",
+      "scholarship": 2700,
+      "feg": 24250,
+      "paying": 35150
+    },
+    {
+      "class": "SYBSc Computer Science",
+      "scholarship": 1635,
+      "feg": 22145,
+      "paying": 33045
+    },
+    {
+      "class": "TYBSc Computer Science",
+      "scholarship": 1635,
+      "feg": 22145,
+      "paying": 33045
+    }
+  ],
+  "pg": [
+    {
+      "class": "MSc Organic Chemistry I",
+      "scholarship_fee": 2195,
+      "feg": null,
+      "university_fee_paying": 34935,
+      "college_fee": 30020
+    },
+    {
+      "class": "MSc Organic Chemistry II",
+      "scholarship_fee": 1845,
+      "feg": null,
+      "university_fee_paying": 33545,
+      "college_fee": 30020
+    },
+    {
+      "class": "MSc Analytical Chemistry I",
+      "scholarship_fee": 2195,
+      "feg": null,
+      "university_fee_paying": 34935,
+      "college_fee": 30020
+    },
+    {
+      "class": "MSc Analytical Chemistry II",
+      "scholarship_fee": 1845,
+      "feg": null,
+      "university_fee_paying": 33545,
+      "college_fee": 30020
+    },
+    {
+      "class": "MSc Physics I",
+      "scholarship_fee": 2195,
+      "feg": null,
+      "university_fee_paying": 34935,
+      "college_fee": 24020
+    },
+    {
+      "class": "MSc Physics II",
+      "scholarship_fee": 1845,
+      "feg": null,
+      "university_fee_paying": 33545,
+      "college_fee": 24020
+    },
+    {
+      "class": "MSc Mathematics I",
+      "scholarship_fee": 2195,
+      "feg": null,
+      "university_fee_paying": 20985,
+      "college_fee": 15000
+    },
+    {
+      "class": "MSc Mathematics II",
+      "scholarship_fee": 1845,
+      "feg": null,
+      "university_fee_paying": 19595,
+      "college_fee": 14000
+    },
+    {
+      "class": "MSc Botany I",
+      "scholarship_fee": 2195,
+      "feg": null,
+      "university_fee_paying": 34935,
+      "college_fee": 19000
+    },
+    {
+      "class": "MSc Botany II",
+      "scholarship_fee": 2045,
+      "feg": null,
+      "university_fee_paying": 33545,
+      "college_fee": 18500
+    },
+    {
+      "class": "MA English I",
+      "scholarship_fee": 2195,
+      "feg": null,
+      "university_fee_paying": 14235,
+      "college_fee": 6000
+    },
+    {
+      "class": "MA English II",
+      "scholarship_fee": 1845,
+      "feg": null,
+      "university_fee_paying": 12845,
+      "college_fee": 5450
+    },
+    {
+      "class": "MA Hindi I",
+      "scholarship_fee": 2195,
+      "feg": null,
+      "university_fee_paying": 14235,
+      "college_fee": 6000
+    },
+    {
+      "class": "MA Hindi II",
+      "scholarship_fee": 1845,
+      "feg": null,
+      "university_fee_paying": 12845,
+      "college_fee": 5450
+    },
+    {
+      "class": "MA Marathi I",
+      "scholarship_fee": 2195,
+      "feg": null,
+      "university_fee_paying": 14235,
+      "college_fee": 6000
+    },
+    {
+      "class": "MA Marathi II",
+      "scholarship_fee": 1845,
+      "feg": null,
+      "university_fee_paying": 12845,
+      "college_fee": 5450
+    },
+    {
+      "class": "MA Geography I",
+      "scholarship_fee": 2195,
+      "feg": null,
+      "university_fee_paying": 17485,
+      "college_fee": 14000
+    },
+    {
+      "class": "MA Geography II",
+      "scholarship_fee": 2045,
+      "feg": null,
+      "university_fee_paying": 16095,
+      "college_fee": 13500
+    },
+    {
+      "class": "MA Economics I",
+      "scholarship_fee": 1895,
+      "feg": null,
+      "university_fee_paying": 14235,
+      "college_fee": 5500
+    },
+    {
+      "class": "MA Economics II",
+      "scholarship_fee": 1745,
+      "feg": null,
+      "university_fee_paying": 12845,
+      "college_fee": 5050
+    },
+    {
+      "class": "MCom I",
+      "scholarship_fee": 2195,
+      "feg": null,
+      "university_fee_paying": 19235,
+      "college_fee": 6500
+    },
+    {
+      "class": "MCom II",
+      "scholarship_fee": 1845,
+      "feg": null,
+      "university_fee_paying": 17885,
+      "college_fee": 6100
+    },
+    {
+      "class": "MCA I",
+      "scholarship_fee": 2495,
+      "feg": 37035,
+      "university_fee_paying": 51585,
+      "college_fee": 41000
+    },
+    {
+      "class": "MCA II",
+      "scholarship_fee": 1845,
+      "feg": 35345,
+      "university_fee_paying": 49895,
+      "college_fee": 40000
+    },
+    {
+      "class": "MSc Computer Science I",
+      "scholarship_fee": 2495,
+      "feg": 39535,
+      "university_fee_paying": 79535,
+      "college_fee": 45000
+    },
+    {
+      "class": "MSc Computer Science II",
+      "scholarship_fee": 1845,
+      "feg": 37845,
+      "university_fee_paying": 77745,
+      "college_fee": 42000
+    }
+  ],
+  "fee_interpretation_warning": "Do not add columns together or promise a final payable total without confirmation from the college accounts office. The chart uses distinct category/fee columns."
+}

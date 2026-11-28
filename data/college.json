@@ -1,0 +1,203 @@
+{
+  "officialName": "New Arts, Commerce and Science College, Parner",
+  "shortName": "NACSCP",
+  "motto": "तेजोऽसि तेजो मे देहि",
+  "mottoTranslation": "O Lord Sun, You are energy; bestow energy and brilliance upon me.",
+  "parentInstitution": {
+    "name": "Ahmednagar Jilha Maratha Vidya Prasarak Samaj",
+    "shortName": "AJMVPS",
+    "founded": 1918,
+    "inspiration": "Chhatrapati Rajarshi Shahu Maharaj of Kolhapur",
+    "registration": "Public Trust registered under the Bombay Public Charitable Trust Act, 1953",
+    "objective": "To impart education to economically backward, downtrodden and weaker sections of society irrespective of caste, creed, sex and religion.",
+    "overview": "Founded in 1918 following the inspiration of Chhatrapati Rajarshi Shahu Maharaj's Maratha Boarding initiative at Ahmednagar (1914), AJMVPS has grown into one of western Maharashtra's largest educational societies serving students from pre-primary to postgraduate and doctoral research."
+  },
+  "established": 1977,
+  "scienceFacultyStarted": 1992,
+  "affiliation": "Savitribai Phule Pune University (SPPU), Pune",
+  "recognitions": [
+    "UGC Section 2(f) & 12(B)",
+    "NAAC A++ (CGPA 3.54, Cycle 4)",
+    "ISO 9001:2015 & ISO 14001:2015",
+    "DST-FIST Sponsored",
+    "RUSA Sponsored",
+    "NIRF Rank Band 101–150 (2017)"
+  ],
+  "campusAreaAcres": 11.4,
+  "institutionalClaims": {
+    "note": "Figures displayed on Principal's Desk are undated institutional claims; verify live 2026-27 counts with the college office.",
+    "facultyCount": 99,
+    "facultyPhdCount": 30,
+    "nonTeachingStaffCount": 35,
+    "studentStrength": 2930,
+    "libraryBooks": "50,801",
+    "libraryEBooks": "31,35,000+",
+    "libraryEJournals": "6,000+",
+    "sourceUrl": "https://newartscollegeparner.edu.in/principal-desk/"
+  },
+  "vision": "To make social development through quality education to poor and socio-economically deprived masses and rural youth.",
+  "mission": "To make all round personality development of students through a disciplined teaching-learning process.",
+  "objectives": [
+    { "title": "Student Encouragement", "text": "To encourage students in general and girls in particular." },
+    { "title": "Modern Techniques", "text": "To encourage students to learn modern techniques and methodologies." },
+    { "title": "Global Competencies", "text": "To develop competencies among students to face global challenges." },
+    { "title": "Scientific Temper", "text": "To inculcate a scientific temper and a humanitarian approach among society." },
+    { "title": "National Development", "text": "To address global and local needs towards national development." }
+  ],
+  "parnerHeritage": "Parner is a historic town in Ahilyanagar (formerly Ahmednagar) district on the sub-ranges of the Sahyadri mountains, connected to the Supa industrial belt. Named after Rishi Parashar, it is the birthplace of freedom fighter Senapati Bapat and near Ralegan Siddhi, associated with rural development pioneer Anna Hazare.",
+  "naac": {
+    "currentGrade": "A++",
+    "currentCgpa": "3.54",
+    "currentCycle": 4,
+    "peerVisit": "27–28 April 2023",
+    "validity": "11 April 2023 – 10 April 2028",
+    "sourceUrl": "https://newartscollegeparner.edu.in/accreditation/",
+    "cycles": [
+      { "cycle": 1, "grade": "B+", "score": "78.00%", "visit": "16–17 Dec 2003", "validity": "08 Jan 2004 – 07 Jan 2009" },
+      { "cycle": 2, "grade": "B", "score": "2.81 CGPA", "visit": "02–04 Feb 2012", "validity": "10 Mar 2012 – 09 Mar 2017" },
+      { "cycle": 3, "grade": "A", "score": "3.07 CGPA", "visit": "15–16 Sep 2017", "validity": "30 Oct 2017 – 29 Oct 2022" },
+      { "cycle": 4, "grade": "A++", "score": "3.54 CGPA", "visit": "27–28 Apr 2023", "validity": "11 Apr 2023 – 10 Apr 2028" }
+    ]
+  },
+  "iqac": {
+    "established": "15 December 2000",
+    "overview": "The Internal Quality Assurance Cell (IQAC) develops conscious, consistent, and catalytic improvements in academic and administrative performance across NAAC Criteria I–VII.",
+    "sourceUrl": "https://newartscollegeparner.edu.in/composition/",
+    "initiatives": [
+      "Annual Quality Assurance Reports (AQAR) & Self-Study Reports (SSR)",
+      "IIQA, DVV & Academic and Administrative Audits (AAA)",
+      "National Education Policy (NEP-2020) curriculum transition & ABC ID integration",
+      "NIRF institutional participation (Rank Band 101–150 in 2017)",
+      "Student Satisfaction Survey (SSS) & structured stakeholder feedback",
+      "Student Mentoring Cell & remedial coaching"
+    ],
+    "bestPractices": [
+      "Student Mentoring & Continuous Academic Support",
+      "Green Campus, Botanical Conservation & Renewable Energy Initiatives",
+      "Rural Community Outreach through NSS, NCC & Earn-and-Learn",
+      "ICT-Enabled Digital Teaching & Central Library Resource Access"
+    ],
+    "distinctiveness": "Empowering first-generation rural learners from drought-prone Parner tehsil with NAAC A++ accredited higher education, research exposure, and values-driven holistic development."
+  },
+  "rusa": {
+    "fullName": "Rashtriya Uchchatar Shiksha Abhiyan",
+    "overview": "New Arts, Commerce and Science College, Parner is a RUSA-sponsored college utilizing central-state strategic funding (60:40 general states ratio) for infrastructure upgradation, laboratory modernization, ICT resources, and quality enhancement.",
+    "objectives": [
+      "Improve overall institutional quality and NAAC accreditation benchmarks.",
+      "Modernize science, computer, and language laboratories and ICT classrooms.",
+      "Promote research, innovation, and faculty capacity building.",
+      "Advance equity and access for rural, SC/ST, OBC, women, and economically weaker learners."
+    ],
+    "sourceUrl": "https://newartscollegeparner.edu.in/"
+  },
+  "infrastructure": {
+    "buildings": [
+      {
+        "name": "Administrative Building",
+        "image": "images/admin.jpg",
+        "features": ["Principal's Cabin", "Vice-Principal & IQAC Office", "Accounts & Establishment", "Seminar Halls", "Girls' Common Room"]
+      },
+      {
+        "name": "Science & Research Block",
+        "image": "images/lab.jpg",
+        "features": ["Well-equipped Science Labs", "Dedicated Computer Science Labs", "Recognized Ph.D. Research Centres", "ICT Classrooms"]
+      },
+      {
+        "name": "Tagore Bhavan & Humanities Block",
+        "image": "images/1.jpg",
+        "features": ["Spacious Lecture Halls", "Modern Language Laboratory", "Virtual Classroom", "Departmental Libraries"]
+      },
+      {
+        "name": "Central Library & Reading Halls",
+        "image": "images/2.jpg",
+        "features": ["50,801+ Books (website figure)", "INFLIBNET & DELNET Digital Access", "Spacious Reading Halls", "Competitive Exam Study Corner"]
+      }
+    ],
+    "campusFacilities": [
+      "11.4-acre eco-friendly green campus",
+      "Rajmata Jijau Girls' Hostel (~90 capacity) & Boys' Hostel (~90 capacity)",
+      "Botanical Garden & Cactus Garden",
+      "College Canteen & Guest House",
+      "Playgrounds & Indoor Gymnasium",
+      "Health Centre & First-Aid Support",
+      "Virtual Classroom & ICT Projectors",
+      "Power Backup & Water Harvesting"
+    ]
+  },
+  "perspectivePlan": {
+    "overview": "Prepared via IQAC to align five-year institutional growth with NEP-2020, research expansion, skill-oriented B.Voc. & certificate programmes, green campus sustainability, and student employability.",
+    "focusAreas": [
+      { "title": "Academic & NEP-2020 Excellence", "points": ["Multidisciplinary credit framework & Academic Bank of Credits (ABC)", "ICT-enabled pedagogy & e-content creation", "Skill-based certificate and vocational courses"] },
+      { "title": "Research & Innovation", "points": ["Strengthening 4 Ph.D. research centres", "Faculty & student publications, patents, and IIC innovation drives", "DST-FIST & RUSA lab utilization"] },
+      { "title": "Infrastructure & Green Campus", "points": ["Solar & renewable energy initiatives", "Botanical conservation & rainwater harvesting", "Smart classrooms and upgraded labs"] },
+      { "title": "Student Welfare & Placement", "points": ["Career Guidance & Placement Cell outreach", "Competitive Examination Centre (MPSC/UPSC/Banking)", "Earn & Learn and scholarship facilitation"] }
+    ]
+  },
+  "extensionServices": [
+    {
+      "name": "National Service Scheme (NSS)",
+      "icon": "fa-hands-helping",
+      "description": "Active NSS units conduct rural development camps, blood donation drives, Shramdan cleanliness campaigns, tree plantation, and community literacy programmes.",
+      "highlights": ["Annual Rural Winter Camps", "Blood Donation & Health Drives", "Environmental Conservation", "Voter & Social Awareness"]
+    },
+    {
+      "name": "National Cadet Corps (NCC)",
+      "icon": "fa-shield-alt",
+      "description": "NCC wing trains cadets in discipline, leadership, civic responsibility, parade drills, and adventure camps.",
+      "highlights": ["Annual Training Camps", "Republic & Independence Day Parades", "Leadership & Disaster Preparedness", "Adventure & Social Outreach"]
+    },
+    {
+      "name": "Women's Empowerment Cell",
+      "icon": "fa-venus",
+      "description": "Organizes gender sensitization workshops, legal awareness, self-defense sessions, and health initiatives for female students.",
+      "highlights": ["Gender Equity Awareness", "Health & Hygiene Workshops", "Safety & Internal Complaints Awareness"]
+    },
+    {
+      "name": "Board of Student Development (BSD)",
+      "icon": "fa-users",
+      "description": "Coordinates Earn & Learn Scheme, Nirbhay Kanya Abhiyan, cultural participation, and student leadership programmes under SPPU.",
+      "highlights": ["Earn & Learn Scheme", "Student Council & Cultural Youth Festival", "Personality Development"]
+    },
+    {
+      "name": "Health Centre",
+      "icon": "fa-heartbeat",
+      "description": "Provides basic campus medical check-ups, first-aid support, and periodic student health and hemoglobin screening camps.",
+      "highlights": ["Annual Student Health Check-up", "First-Aid Facility", "Health Awareness Camps"]
+    }
+  ],
+  "placement": {
+    "cellName": "Career Guidance and Placement Cell",
+    "overview": "The Career Guidance and Placement Cell supports students with career counseling, resume and interview preparation, competitive exam guidance, and employer outreach.",
+    "sourceUrl": "https://newartscollegeparner.edu.in/studentssection/career-guidance-and-placement-cell/",
+    "historicalNote": "The Computer Science department page lists historical placement examples and counts for academic years 2017–18 through 2021–22. These are historical departmental records and do not represent current-year placement guarantees or college-wide totals.",
+    "services": [
+      "Campus recruitment coordination & off-campus drive alerts",
+      "Soft skills, aptitude, and interview readiness workshops",
+      "Competitive Examination Centre guidance (MPSC, UPSC, Banking, SSC)",
+      "Higher-studies and career counseling sessions"
+    ]
+  },
+  "studentCorner": {
+    "abcPortalUrl": "https://www.abc.gov.in/",
+    "scholarshipsUrl": "https://newartscollegeparner.edu.in/scholarships/",
+    "studentWelfareUrl": "https://newartscollegeparner.edu.in/staff-and-students/",
+    "magazineName": "Chetana",
+    "inductionProgramme": "Deeksharambh (Student Induction Programme)",
+    "hostels": {
+      "girlsHostel": "Rajmata Jijau Girls' Hostel (~90 capacity)",
+      "boysHostel": "Boys' Hostel (~90 capacity)"
+    }
+  },
+  "gallery": [
+    { "src": "images/1.jpg", "title": "Main Campus View", "category": "Campus" },
+    { "src": "images/admin.jpg", "title": "Administrative Building", "category": "Infrastructure" },
+    { "src": "images/lab.jpg", "title": "Science & Computer Laboratories", "category": "Academics" },
+    { "src": "images/2.jpg", "title": "Green Campus & Gardens", "category": "Campus" },
+    { "src": "images/3.webp", "title": "Seminar & Auditorium Facilities", "category": "Events" },
+    { "src": "images/4.webp", "title": "Student Amenities & Canteen", "category": "Facilities" },
+    { "src": "images/5.webp", "title": "NSS & Extension Activities", "category": "Extension" },
+    { "src": "images/6.webp", "title": "ICT & Smart Classroom", "category": "Academics" },
+    { "src": "images/7.webp", "title": "Campus Student Life", "category": "Campus" },
+    { "src": "images/home.png", "title": "College Building Panorama", "category": "Campus" }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "sourceUrl": "https://newartscollegeparner.edu.in/academics/programmes/",
+  "admissions": {
+    "academicYear": "2026-27",
+    "pageUrl": "https://newartscollegeparner.edu.in/admissions/",
+    "onlinePortalUrl": "https://nacparner.vriddhionline.com/",
+    "technicalSupport": {
+      "name": "Vilas Bhapkar",
+      "phones": ["9226832386", "9130046322"]
+    },
+    "note": "Check the latest admission notice on the admissions page or college office for current-year intake, merit lists, required documents, and submission deadlines."
+  },
+  "discrepancyNote": "The official 2026-27 PG Fee Chart lists M.A. Economics and MCA, even though the main Academic Programmes page does not list them. Please confirm live admission availability with the college office.",
+  "programmes": [
+    {
+      "level": "Undergraduate (UG)",
+      "faculty": "Arts",
+      "name": "B.A. (Bachelor of Arts)",
+      "specializations": ["Marathi", "Hindi", "English", "History", "Economics", "Political Science", "Geography"],
+      "duration": "3 / 4 years (as per NEP-2020 / SPPU structure)",
+      "eligibility": "10+2 / HSC pass or equivalent (verify current admission notice).",
+      "intake": "Verify current intake with college office",
+      "sourceUrl": "https://newartscollegeparner.edu.in/academics/programmes/",
+      "verificationStatus": "verified"
+    },
+    {
+      "level": "Undergraduate (UG)",
+      "faculty": "Commerce",
+      "name": "B.Com. (Bachelor of Commerce)",
+      "specializations": ["Commerce, Accounting & Business Administration"],
+      "duration": "3 / 4 years (as per NEP-2020 / SPPU structure)",
+      "eligibility": "10+2 / HSC pass or equivalent (verify current admission notice).",
+      "intake": "Verify current intake with college office",
+      "sourceUrl": "https://newartscollegeparner.edu.in/academics/programmes/",
+      "verificationStatus": "verified"
+    },
+    {
+      "level": "Undergraduate (UG)",
+      "faculty": "Commerce",
+      "name": "B.B.A. (Computer Application)",
+      "specializations": ["Computer Applications & Management"],
+      "duration": "3 years",
+      "eligibility": "10+2 / HSC pass or equivalent (verify current admission notice).",
+      "intake": "Verify current intake with college office",
+      "sourceUrl": "https://newartscollegeparner.edu.in/academics/programmes/",
+      "verificationStatus": "verified"
+    },
+    {
+      "level": "Undergraduate (UG)",
+      "faculty": "Science",
+      "name": "B.Sc. (Bachelor of Science)",
+      "specializations": ["Botany", "Chemistry", "Physics", "Mathematics", "Zoology"],
+      "duration": "3 / 4 years (as per NEP-2020 / SPPU structure)",
+      "eligibility": "10+2 / HSC Science pass (verify subject criteria in admission notice).",
+      "intake": "Verify current intake with college office",
+      "sourceUrl": "https://newartscollegeparner.edu.in/academics/programmes/",
+      "verificationStatus": "verified"
+    },
+    {
+      "level": "Undergraduate (UG)",
+      "faculty": "Science",
+      "name": "B.Sc. Computer Science",
+      "specializations": ["Computer Science"],
+      "duration": "3 years",
+      "eligibility": "HSC with Mathematics, or a three-year diploma after SSC.",
+      "intake": "160 (listed on Computer Science department page; verify current-year intake)",
+      "sourceUrl": "https://newartscollegeparner.edu.in/department/science/computer-science/",
+      "verificationStatus": "verified"
+    },
+    {
+      "level": "Undergraduate (UG)",
+      "faculty": "Vocational Education",
+      "name": "B.Voc. (Bachelor of Vocation)",
+      "specializations": ["Software Development", "Renewable Energy Technology & Management"],
+      "duration": "3 years",
+      "eligibility": "10+2 / HSC or equivalent (verify current admission notice).",
+      "intake": "Verify current intake with college office",
+      "sourceUrl": "https://newartscollegeparner.edu.in/academics/programmes/",
+      "verificationStatus": "verified"
+    },
+    {
+      "level": "Postgraduate (PG)",
+      "faculty": "Arts",
+      "name": "M.A. (Master of Arts)",
+      "specializations": ["Marathi", "Hindi", "English", "Geography"],
+      "duration": "2 years",
+      "eligibility": "Relevant Bachelor's degree from a recognized university.",
+      "intake": "Verify current intake with college office",
+      "sourceUrl": "https://newartscollegeparner.edu.in/academics/programmes/",
+      "verificationStatus": "verified"
+    },
+    {
+      "level": "Postgraduate (PG)",
+      "faculty": "Commerce",
+      "name": "M.Com. (Master of Commerce)",
+      "specializations": ["Commerce"],
+      "duration": "2 years",
+      "eligibility": "B.Com. or equivalent Bachelor's degree.",
+      "intake": "Verify current intake with college office",
+      "sourceUrl": "https://newartscollegeparner.edu.in/academics/programmes/",
+      "verificationStatus": "verified"
+    },
+    {
+      "level": "Postgraduate (PG)",
+      "faculty": "Science",
+      "name": "M.Sc. (Botany, Chemistry, Physics, Mathematics, Zoology)",
+      "specializations": ["Botany", "Analytical Chemistry", "Organic Chemistry", "Physics", "Mathematics", "Zoology"],
+      "duration": "2 years",
+      "eligibility": "Relevant B.Sc. degree in the respective subject.",
+      "intake": "Verify current intake with college office",
+      "sourceUrl": "https://newartscollegeparner.edu.in/academics/programmes/",
+      "verificationStatus": "verified"
+    },
+    {
+      "level": "Postgraduate (PG)",
+      "faculty": "Science",
+      "name": "M.Sc. Computer Science",
+      "specializations": ["Computer Science"],
+      "duration": "2 years",
+      "eligibility": "Relevant B.Sc./B.E./B.Voc. qualifications with 50% marks as specified on the Computer Science department page.",
+      "intake": "60 (listed on Computer Science department page; verify current-year intake)",
+      "sourceUrl": "https://newartscollegeparner.edu.in/department/science/computer-science/",
+      "verificationStatus": "verified"
+    },
+    {
+      "level": "Postgraduate (PG — Verify Availability)",
+      "faculty": "Arts / Computer Applications",
+      "name": "M.A. Economics & MCA",
+      "specializations": ["M.A. Economics", "MCA"],
+      "duration": "2 years",
+      "eligibility": "Appears in the 2026-27 PG Fee Chart, but omitted from the main Academic Programmes page. Confirm active admission availability with the college office.",
+      "intake": "Needs Verification",
+      "sourceUrl": "https://newartscollegeparner.edu.in/wp-content/uploads/2026/07/PG-Fee-Chart-2026-27_0001.pdf",
+      "verificationStatus": "needs_verification"
+    },
+    {
+      "level": "Research (Ph.D.)",
+      "faculty": "Research Centres",
+      "name": "Ph.D. Research Programmes",
+      "specializations": ["Ph.D. Hindi", "Ph.D. Geography", "Ph.D. Chemistry", "Ph.D. Botany"],
+      "duration": "As per SPPU Ph.D. norms",
+      "eligibility": "Master's degree with SPPU PET / NET / SET qualification as per university rules.",
+      "intake": "Subject to recognized research guide availability",
+      "sourceUrl": "https://newartscollegeparner.edu.in/academics/programmes/",
+      "verificationStatus": "verified"
+    }
+  ],
+  "certificateCourses": [
+    { "title": "Microsoft Office Fundamentals", "department": "Computer Science", "sourceUrl": "https://newartscollegeparner.edu.in/department/science/computer-science/" },
+    { "title": "Android App Development", "department": "Computer Science", "sourceUrl": "https://newartscollegeparner.edu.in/department/science/computer-science/" }
+  ]
+}

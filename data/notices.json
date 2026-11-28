@@ -1,0 +1,64 @@
+{
+  "notices": [
+    {
+      "id": "adm-2026-27",
+      "title": "Admissions 2026-27 — Online Application Portal Open",
+      "date": "2026-07-15",
+      "academicYear": "2026-27",
+      "category": "Admissions",
+      "description": "Online admission forms for UG and PG programmes (2026-27) are available via the Vriddhi admission portal. Verify course-specific eligibility, merit dates, and document checklists on the official admissions page.",
+      "documentUrl": "https://nacparner.vriddhionline.com/",
+      "sourceUrl": "https://newartscollegeparner.edu.in/admissions/",
+      "isNew": true,
+      "isHistorical": false
+    },
+    {
+      "id": "ug-fee-2026-27",
+      "title": "UG Fee Chart Published for Academic Year 2026-27",
+      "date": "2026-07-10",
+      "academicYear": "2026-27",
+      "category": "Fees",
+      "description": "Official 2026-27 Undergraduate fee structure covering BA, BCom, BSc, BBA/BCA, BVoc, and BSc Computer Science across Scholarship, EBC/FEG, and Paying categories.",
+      "documentUrl": "https://newartscollegeparner.edu.in/wp-content/uploads/2026/07/UG-Fee-Chart-2026-27_0001.pdf",
+      "sourceUrl": "https://newartscollegeparner.edu.in/admissions/",
+      "isNew": true,
+      "isHistorical": false
+    },
+    {
+      "id": "pg-fee-2026-27",
+      "title": "PG Fee Chart Published for Academic Year 2026-27",
+      "date": "2026-07-10",
+      "academicYear": "2026-27",
+      "category": "Fees",
+      "description": "Official 2026-27 Postgraduate fee structure showing separate Scholarship, FEG, University Fee Paying, and College Fee columns. Confirm final payable totals with the accounts office.",
+      "documentUrl": "https://newartscollegeparner.edu.in/wp-content/uploads/2026/07/PG-Fee-Chart-2026-27_0001.pdf",
+      "sourceUrl": "https://newartscollegeparner.edu.in/admissions/",
+      "isNew": true,
+      "isHistorical": false
+    },
+    {
+      "id": "naac-cycle-4",
+      "title": "NAAC Cycle 4 Accreditation — Grade A++ (CGPA 3.54)",
+      "date": "2023-04-11",
+      "academicYear": "2023-2028",
+      "category": "IQAC / NAAC",
+      "description": "Accredited by NAAC in the 4th Cycle with Grade A++ (CGPA 3.54), valid from 11 April 2023 to 10 April 2028.",
+      "documentUrl": "https://newartscollegeparner.edu.in/accreditation/",
+      "sourceUrl": "https://newartscollegeparner.edu.in/accreditation/",
+      "isNew": false,
+      "isHistorical": false
+    },
+    {
+      "id": "exam-portal-ref",
+      "title": "Examination Schedules & University Circulars",
+      "date": "2026-11-01",
+      "academicYear": "2026-27",
+      "category": "Examination",
+      "description": "Check the official college website Examination section and SPPU circulars for current semester internal evaluation and university exam timetables.",
+      "documentUrl": "https://newartscollegeparner.edu.in/",
+      "sourceUrl": "https://newartscollegeparner.edu.in/",
+      "isNew": false,
+      "isHistorical": false
+    }
+  ]
+}
