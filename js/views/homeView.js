@@ -121,7 +121,7 @@ export function renderHomeView(data) {
 
             <div class="text-end mt-3 d-flex justify-content-end gap-2 flex-wrap">
               <a href="#/fees" class="cta-btn cta-btn-outline" style="font-size:13px;padding:10px 20px;">
-                <i class="fas fa-rupee-sign"></i> 2026-27 Fee Charts
+                2026-27 Fee Charts
               </a>
               <a href="#/academics" class="cta-btn cta-btn-primary" style="font-size:13px;padding:10px 22px;">
                 <i class="fas fa-list"></i> View All Programmes
