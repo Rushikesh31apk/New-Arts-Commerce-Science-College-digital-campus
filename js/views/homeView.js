@@ -16,12 +16,12 @@ export function renderHomeView(data) {
         <div class="row align-items-center">
           <div class="col-lg-6 hero-content">
             <div class="hero-eyebrow">
-              <i class="fas fa-award"></i> NAAC ${escapeHtml(college.naac.currentGrade)} Accredited — CGPA ${escapeHtml(college.naac.currentCgpa)} (Cycle ${escapeHtml(college.naac.currentCycle)})
-            </div>
+              <i class="fas fa-award"></i> NAAC ${escapeHtml(college.naac.currentGrade)} Accredited — CGPA ${escapeHtml(college.naac.currentCgpa)} 
+                          </div>
 
             <h1 class="hero-title">
               New Arts, Commerce<br>
-              <span>&amp; Science College</span>
+              &amp; Science College
             </h1>
             <p class="hero-subtitle-college">
               Parner, Ahilyanagar — Est. ${escapeHtml(college.established)} | AJMVPS | SPPU Affiliated
@@ -30,7 +30,7 @@ export function renderHomeView(data) {
               Empowering rural youth with quality higher education. NAAC ${escapeHtml(college.naac.currentGrade)} (${escapeHtml(college.naac.currentCgpa)} CGPA, valid ${escapeHtml(college.naac.validity)}) · RUSA · DST-FIST · ISO 9001:2015 — committed to academic excellence and holistic development.
             </p>
 
-            <div class="naac-badge">
+            <div class="naac-badge">  
               <i class="fas fa-star" style="color:#fbbf24;font-size:22px;"></i>
               <div>
                 <div>NAAC ${escapeHtml(college.naac.currentGrade)} Grade</div>
@@ -367,7 +367,7 @@ export function renderHomeView(data) {
     <section class="cta-section text-center text-white">
       <div class="container">
         <h2 style="font-family:'Playfair Display',serif;font-size:clamp(26px,3.8vw,44px);font-weight:800;" class="mb-3">
-          Begin Your Academic Journey at NACSCP Parner
+          Begin Your Academic Journey at <br> New Arts, Commerce and Science College, Parner
         </h2>
         <p class="mx-auto mb-4" style="max-width:600px;opacity:.9;">
           Explore 2026-27 admissions, official fee charts, departments, and campus support services — or ask ATHEN anytime.
