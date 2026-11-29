@@ -1881,3 +1881,8 @@ main { min-height: 60vh; }
 [data-bs-theme="dark"] .text-secondary,
 [data-bs-theme="dark"] .text-muted,
 [data-bs-theme="dark"] .small.text-muted { color: #b7c8ce !important; }
+
+.athen-bubble.assistant strong { font-weight: 700; color: var(--teal-deep); }
+.athen-bubble.assistant em { color: var(--gray); }
+[data-bs-theme="dark"] .athen-bubble.assistant strong { color: #fff; }
+[data-bs-theme="dark"] .athen-bubble.assistant em { color: #a3b8bf; }
