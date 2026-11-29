@@ -10,6 +10,16 @@ const STORAGE_KEYS = {
 /**
  * Polished institutional crest / AI shield emblem for ATHEN (no cartoon robot).
  */
+/**
+ * Safely render ATHEN's light markdown: **bold** and _italic_.
+ * Text is HTML-escaped FIRST, so nothing from the model can inject markup.
+ */
+function formatAthenText(text) {
+  return escapeHtml(text)
+    .replace(/\*\*([^*\n]+?)\*\*/g, '<strong>$1</strong>')
+    .replace(/(^|[\s(])_([^_\n]+?)_(?=[\s).,;:!?]|$)/g, '$1<em>$2</em>');
+}
+
 function athenEmblemSvg(size = 28) {
   return `
     <svg width="${size}" height="${size}" viewBox="0 0 36 36" fill="none" aria-hidden="true">
@@ -190,7 +200,7 @@ export function initAthenWidget() {
 
         parts.push(`
           <div class="athen-bubble assistant">
-            <div style="white-space:pre-line;">${escapeHtml(msg.text)}</div>
+            <div style="white-space:pre-line;">${formatAthenText(msg.text)}</div>
             ${sourcesHtml}
             ${relatedHtml}
           </div>
