@@ -35,60 +35,67 @@
 <body>
   <a href="#main-content" class="skip-link">Skip to main content</a>
 
-  <!-- TOP INSTITUTIONAL HEADER -->
-  <header class="top-header">
+  <!-- TOP INSTITUTIONAL HEADER (desktop only; hidden below 1200px) -->
+  <header class="top-header d-none d-xl-block">
     <div class="top-header-container">
       <div class="header-left">
-        <a href="#/home" aria-label="NACSCP Home">
-          <img src="images/homelogo.png" alt="AJMVPS College Crest" class="college-logo">
+        <a href="#/home" class="header-logo-link" aria-label="NACSCP Home">
+          <img src="images/header-logos.png" alt="College crest and Savitribai Phule Pune University emblem" class="header-logos" width="185" height="75">
         </a>
         <div class="college-title-box">
           <div class="society-name">Ahmednagar Jilha Maratha Vidya Prasarak Samaj's</div>
-          <div class="college-main-name">NEW ARTS, COMMERCE AND SCIENCE COLLEGE, PARNER</div>
-          <div class="college-sub-text">Affiliated to Savitribai Phule Pune University, Pune · NAAC A++ (3.54 CGPA, Cycle 4)</div>
+          <div class="college-main-name">New Arts, Commerce and Science College, Parner</div>
+          <div class="college-sub-text">Affiliated to Savitribai Phule Pune University, Pune <span class="sep" aria-hidden="true"></span> NAAC A++ (3.54 CGPA, Cycle 4)</div>
         </div>
       </div>
 
       <div class="header-right">
-        <a href="#/students" class="header-btn">Admissions 2026-27</a>
-        <a href="#/contact" class="header-btn">Contact &amp; RTI</a>
-        <button type="button" class="header-btn" onclick="window.openAthenAssistant && window.openAthenAssistant()">Ask ATHEN AI</button>
-        <img src="images/Savitribai_Phule_Pune_University_Logo.png" alt="Savitribai Phule Pune University Logo" class="sppu-header-logo d-none d-md-block">
+        <a href="#/students" class="header-btn header-btn-primary">Admissions 2026-27</a>
+        <a href="#/contact" class="header-btn header-btn-outline">Contact &amp; RTI</a>
+        <button type="button" class="header-btn header-btn-navy" onclick="window.openAthenAssistant && window.openAthenAssistant()"><i class="fas fa-comments"></i>Ask ATHEN AI</button>
       </div>
     </div>
   </header>
 
-  <!-- ANNOUNCEMENT TICKER -->
-  <div class="ticker-wrapper" role="region" aria-label="Latest Announcements">
-    <div class="ticker-track" id="tickerTrack">
-      <a class="ticker-item" href="#/students">Admissions Open 2026-27 — Vriddhi Online Portal</a>
-      <a class="ticker-item" href="#/iqac">NAAC A++ Grade (3.54 CGPA, Cycle 4)</a>
+  <!-- ANNOUNCEMENT TICKER (desktop only) -->
+  <div class="ticker-wrapper d-none d-xl-flex" role="region" aria-label="Latest Announcements">
+    <span class="ticker-label">Latest</span>
+    <div class="ticker-viewport">
+      <div class="ticker-track" id="tickerTrack">
+        <a class="ticker-item" href="#/students">Admissions Open 2026-27 — Vriddhi Online Portal</a>
+        <a class="ticker-item" href="#/iqac">NAAC A++ Grade (3.54 CGPA, Cycle 4)</a>
+      </div>
     </div>
   </div>
 
   <!-- STICKY NAVIGATION -->
-  <nav class="main-nav navbar navbar-expand-lg" id="mainNav" aria-label="Main Navigation">
-    <div class="container-fluid">
-      <a class="nav-brand" href="#/home">
-        <img src="images/Logos.png" alt="NACSCP Logo" style="width:74px;height:34px;object-fit:contain;">
-        <div>
-          <div class="nav-brand-text">NACSCP</div>
-          <div class="nav-brand-sub">तेजोऽसि तेजो मे देहि</div>
-        </div>
+  <nav class="main-nav navbar navbar-expand-xl" id="mainNav" aria-label="Main Navigation">
+    <div class="container-fluid nav-inner">
+      <a class="nav-brand d-xl-none" href="#/home" aria-label="NACSCP Home">
+        <img src="images/Logos.png" alt="" class="nav-brand-logo" width="40" height="32">
+        <span class="nav-brand-copy">
+          <span class="nav-brand-text">NACSCP</span>
+          <span class="nav-brand-sub">New Arts College, Parner</span>
+        </span>
       </a>
 
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon"></span>
+        <span class="toggler-bars" aria-hidden="true"><span></span><span></span><span></span></span><span class="toggler-label">Menu</span>
       </button>
 
       <div class="collapse navbar-collapse" id="navbarNav">
-        <ul class="navbar-nav ms-auto align-items-lg-center">
+        <div class="mobile-quick d-xl-none">
+          <a href="#/students" class="mobile-quick-btn mobile-quick-primary"><i class="fas fa-user-graduate"></i>Admissions</a>
+          <a href="#/contact" class="mobile-quick-btn"><i class="fas fa-phone"></i>Contact</a>
+          <button type="button" class="mobile-quick-btn js-close-nav" onclick="window.openAthenAssistant && window.openAthenAssistant()"><i class="fas fa-comments"></i>ATHEN AI</button>
+        </div>
+        <ul class="navbar-nav align-items-xl-center">
           <li class="nav-item">
-            <a class="nav-link active" href="#/home">HOME</a>
+            <a class="nav-link active" href="#/home">Home</a>
           </li>
 
           <li class="nav-item dropdown">
-            <a class="nav-link dropdown-toggle" href="#/about-college" data-bs-toggle="dropdown">ABOUT US</a>
+            <a class="nav-link dropdown-toggle" href="#/about-college" data-bs-toggle="dropdown" aria-expanded="false">About Us</a>
             <ul class="dropdown-menu">
               <li><a class="dropdown-item" href="#/about-institution">About Institution (AJMVPS)</a></li>
               <li><a class="dropdown-item" href="#/about-college">About College</a></li>
@@ -102,7 +109,7 @@
           </li>
 
           <li class="nav-item dropdown">
-            <a class="nav-link dropdown-toggle" href="#/administration" data-bs-toggle="dropdown">ADMINISTRATION</a>
+            <a class="nav-link dropdown-toggle" href="#/administration" data-bs-toggle="dropdown" aria-expanded="false">Administration</a>
             <ul class="dropdown-menu">
               <li><a class="dropdown-item" href="#/administration">Principal &amp; Vice-Principal Desk</a></li>
               <li><a class="dropdown-item" href="#/staff">Teaching &amp; Admin Staff</a></li>
@@ -112,7 +119,7 @@
           </li>
 
           <li class="nav-item dropdown">
-            <a class="nav-link dropdown-toggle" href="#/iqac" data-bs-toggle="dropdown">IQAC</a>
+            <a class="nav-link dropdown-toggle" href="#/iqac" data-bs-toggle="dropdown" aria-expanded="false">IQAC</a>
             <ul class="dropdown-menu">
               <li><a class="dropdown-item" href="#/iqac">IQAC &amp; NAAC (A++ 3.54)</a></li>
               <li><a class="dropdown-item" href="#/notices">AQAR, SSR &amp; Documents</a></li>
@@ -120,7 +127,7 @@
           </li>
 
           <li class="nav-item dropdown">
-            <a class="nav-link dropdown-toggle" href="#/academics" data-bs-toggle="dropdown">ACADEMICS</a>
+            <a class="nav-link dropdown-toggle" href="#/academics" data-bs-toggle="dropdown" aria-expanded="false">Academics</a>
             <ul class="dropdown-menu">
               <li><a class="dropdown-item" href="#/academics">Programmes (UG, PG, Ph.D.)</a></li>
               <li><a class="dropdown-item" href="#/academics">Academic Calendar &amp; TLP</a></li>
@@ -129,10 +136,10 @@
           </li>
 
           <li class="nav-item dropdown">
-            <a class="nav-link dropdown-toggle" href="#/departments" data-bs-toggle="dropdown">DEPARTMENTS</a>
-            <ul class="dropdown-menu">
-              <li><a class="dropdown-item fw-bold" href="#/departments">All 19 Departments Hub</a></li>
-              <li><hr class="dropdown-divider bg-secondary"></li>
+            <a class="nav-link dropdown-toggle" href="#/departments" data-bs-toggle="dropdown" aria-expanded="false">Departments</a>
+            <ul class="dropdown-menu dd-grid">
+              <li class="dd-span"><a class="dropdown-item fw-bold" href="#/departments">All 19 Departments Hub</a></li>
+              <li class="dd-span"><hr class="dropdown-divider"></li>
               <li><a class="dropdown-item" href="#/department/computer-science">Computer Science</a></li>
               <li><a class="dropdown-item" href="#/department/chemistry">Chemistry</a></li>
               <li><a class="dropdown-item" href="#/department/physics">Physics</a></li>
@@ -150,12 +157,12 @@
           </li>
 
           <li class="nav-item">
-            <a class="nav-link" href="#/examination">EXAMINATION</a>
+            <a class="nav-link" href="#/examination">Examination</a>
           </li>
 
           <li class="nav-item dropdown">
-            <a class="nav-link dropdown-toggle" href="#/students" data-bs-toggle="dropdown">STUDENTS</a>
-            <ul class="dropdown-menu">
+            <a class="nav-link dropdown-toggle" href="#/students" data-bs-toggle="dropdown" aria-expanded="false">Students</a>
+            <ul class="dropdown-menu dropdown-menu-xl-end">
               <li><a class="dropdown-item" href="#/students">Admissions 2026-27 &amp; Welfare</a></li>
               <li><a class="dropdown-item" href="#/fees">2026-27 UG &amp; PG Fee Charts</a></li>
               <li><a class="dropdown-item" href="#/placement">Placement Cell</a></li>
@@ -164,8 +171,8 @@
           </li>
 
           <li class="nav-item dropdown">
-            <a class="nav-link dropdown-toggle" href="#/notices" data-bs-toggle="dropdown">MORE</a>
-            <ul class="dropdown-menu">
+            <a class="nav-link dropdown-toggle" href="#/notices" data-bs-toggle="dropdown" aria-expanded="false">More</a>
+            <ul class="dropdown-menu dropdown-menu-xl-end">
               <li><a class="dropdown-item" href="#/notices">Notices, Events &amp; Downloads</a></li>
               <li><a class="dropdown-item" href="#/alumni">Alumni Association</a></li>
               <li><a class="dropdown-item" href="#/contact">Contact, RTI, Tenders &amp; FAQ</a></li>
@@ -173,18 +180,12 @@
             </ul>
           </li>
 
-          <li class="nav-item ms-lg-2 my-2 my-lg-0">
-            <a href="#/search" class="nav-search-btn" aria-label="Search Website">
-              <i class="fas fa-search"></i> Search
-            </a>
-          </li>
-
-          <li class="nav-item ms-lg-2 mb-2 mb-lg-0">
-            <a class="cta-btn cta-btn-primary" href="https://nacparner.vriddhionline.com/" target="_blank" rel="noopener noreferrer" style="padding:8px 16px;font-size:12.5px;">
-              <i class="fas fa-user-plus"></i> Apply 2026-27
-            </a>
-          </li>
         </ul>
+
+        <div class="nav-actions">
+          <a href="#/search" class="nav-search-btn" aria-label="Search website"><i class="fas fa-search"></i><span>Search</span></a>
+          <a class="nav-apply" href="https://nacparner.vriddhionline.com/" target="_blank" rel="noopener noreferrer"><i class="fas fa-user-plus"></i>Apply 2026-27</a>
+        </div>
       </div>
     </div>
   </nav>
@@ -197,14 +198,14 @@
     <div class="container">
       <div class="row g-4">
         <div class="col-lg-4 col-md-6">
-          <div class="d-flex align-items-center gap-2 mb-3">
-            <img src="images/Logos.png" alt="NACSCP Logo" style="height:40px;object-fit:contain;">
-            <div class="fw-bold text-white" style="font-family:'Playfair Display',serif;">NACSCP, Parner</div>
+          <div class="footer-brand">
+            <img src="images/Logos.png" alt="NACSCP Logo" height="40">
+            <span>New Arts, Commerce and Science College, Parner</span>
           </div>
-          <p class="small text-secondary" style="max-width:330px;">
+          <p class="footer-about">
             Ahmednagar Jilha Maratha Vidya Prasarak Samaj's New Arts, Commerce and Science College, Parner — empowering rural youth since 1977.
           </p>
-          <button type="button" class="btn btn-sm btn-primary-orange rounded-pill px-3 fw-bold mt-2" onclick="window.openAthenAssistant && window.openAthenAssistant()">
+          <button type="button" class="btn btn-sm btn-primary-orange px-3 fw-bold mt-2" onclick="window.openAthenAssistant && window.openAthenAssistant()">
             <i class="fas fa-comments me-1"></i> Chat with ATHEN
           </button>
         </div>
@@ -220,6 +221,7 @@
             <li><a href="#/notices">Notices &amp; Downloads</a></li>
           </ul>
         </div>
+        
 
         <div class="col-lg-2 col-md-6 col-6">
           <h6>Governance &amp; Info</h6>
