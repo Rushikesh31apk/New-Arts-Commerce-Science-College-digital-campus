@@ -16,8 +16,11 @@ const STORAGE_KEYS = {
  */
 function formatAthenText(text) {
   return escapeHtml(text)
-    .replace(/\*\*([^*\n]+?)\*\*/g, '<strong>$1</strong>')
-    .replace(/(^|[\s(])_([^_\n]+?)_(?=[\s).,;:!?]|$)/g, '$1<em>$2</em>');
+    .replace(/^\s*\*\s+/gm, '• ')                                    // "* item" -> bullet
+    .replace(/\*\*([^\n]+?)\*\*/g, '<strong>$1</strong>')            // **bold**
+    .replace(/\*([^*\n]+?)\*/g, '<strong>$1</strong>')               // *bold*
+    .replace(/\*/g, '')                                              // remove stray *
+    .replace(/(^|[\s(])_([^_\n]+?)_(?=[\s).,;:!?]|$)/g, '$1<em>$2</em>'); // _italic_
 }
 
 function athenEmblemSvg(size = 28) {
